@@ -1,0 +1,3 @@
+# Archive a refunded learner's progress instead of deleting it
+
+When a refund succeeds, the learner's access to the course ends, but their progress is archived rather than deleted, and it is restored if they buy the course again. We keep the record because refunds move money and may be disputed, and we need to show what the learner had done when the decision was made. Access ends only at Refund Successful, not at approval, so a bounced transfer doesn't leave the learner with neither the course nor the money. Deleting progress was rejected because it would remove the evidence behind the refund decision, and keeping access after a refund was rejected because it would give content away for money already returned.
